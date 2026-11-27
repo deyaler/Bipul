@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">স্মৃতির দেয়াল</string>
+    <string name="app_subtitle">মানুষ • পরিবার • স্মৃতি</string>
+    <string name="community_tagline">Community Memory Archive</string>
+
+    <string name="nav_home">হোম</string>
+    <string name="nav_find">খুঁজুন</string>
+    <string name="nav_upload">যোগ করুন</string>
+    <string name="nav_tree">পরিবার</string>
+    <string name="nav_about">প্রতিষ্ঠাতা</string>
+    <string name="nav_details">বিস্তারিত</string>
+    <string name="nav_contact">যোগাযোগ</string>
+
+    <string name="search_placeholder">নাম, পিতার নাম বা গ্রামের নাম লিখুন...</string>
+    <string name="search_button">খুঁজুন</string>
+    <string name="cd_open_drawer">প্রতিষ্ঠাতা ও মেনু ড্রয়ার খুলুন</string>
+    <string name="cd_back">পিছনে যান</string>
+    <string name="cd_close">বন্ধ করুন</string>
+    <string name="cd_previous_photo">আগের ছবি</string>
+    <string name="cd_next_photo">পরের ছবি</string>
+    <string name="cd_clear_search">অনুসন্ধান মুছুন</string>
+    <string name="cd_founder_photo">বিপুল শেখের ছবি</string>
+    <string name="cd_person_photo">প্রোফাইলের ছবি</string>
+    <string name="cd_hero_illustration">স্মৃতির দেয়াল ঐতিহ্যবাহী দৃশ্য</string>
+
+    <string name="founder_name">বিপুল শেখ</string>
+    <string name="founder_role">প্রতিষ্ঠাতা • স্মৃতির দেয়াল</string>
+    <string name="founder_location">সাইনদহ, পলাশবাড়ী-৫৭৩০, গাইবান্ধা</string>
+    <string name="founder_email">bipul.mgl1@gmail.com</string>
+    <string name="founder_phone_primary">01723-068952</string>
+    <string name="founder_phone_secondary">01602-350708</string>
+</resources>

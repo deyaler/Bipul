@@ -1,0 +1,8 @@
+{
+  "name": "স্মৃতির দেয়াল",
+  "description": "স্মৃতির দেয়াল — মানুষের ছবি, পরিচয়, পারিবারিক সম্পর্ক ও স্মৃতি সংরক্ষণের একটি স্বেচ্ছাসেবী সামাজিক উদ্যোগ (Community Memory Archive)।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

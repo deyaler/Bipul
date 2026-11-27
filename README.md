@@ -1,11 +1,18 @@
-<div align="center">
+# স্মৃতির দেয়াল | Community Memory Archive (Android)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**স্মৃতির দেয়াল** হলো মানুষের ছবি, পরিচয়, পারিবারিক সম্পর্ক এবং গুরুত্বপূর্ণ স্মৃতি সংরক্ষণের একটি স্বেচ্ছাসেবী সামাজিক উদ্যোগের নেটিভ অ্যান্ড্রয়েড (Kotlin + Jetpack Compose) অ্যাপ্লিকেশন।
 
-  <h1>Built with AI Studio</h2>
+## প্রধান ফিচারসমূহ
+- **হোম ও লাইভ পরিসংখ্যান**: আর্কাইভের মোট, জীবিত ও প্রয়াত মানুষের পরিসংখ্যান, **আজকের স্মৃতি** (Featured Memorial) এবং **আজকের জন্মদিন** প্রদর্শন।
+- **মানুষ খুঁজুন ও প্রোফাইল**: নাম, পিতার নাম, গ্রাম, উপজেলা, জেলা বা Person ID দিয়ে পাবলিক প্রোফাইল অনুসন্ধান; প্রয়াত ব্যক্তিদের জন্য শ্রদ্ধাঞ্জলি ও হাদিস কার্ড, বয়স/জীবনকাল হিসাব, জন্মদিন কাউন্টডাউন, ওয়াটারমার্কযুক্ত ছবির গ্যালারি ও ফুলস্ক্রিন লাইটবক্স এবং Access Key-এর মাধ্যমে প্রাইভেট প্রোফাইল অ্যাক্সেস।
+- **স্মৃতি যোগ করুন**: Android Photo Picker ব্যবহার করে ছবি নির্বাচন (প্রতিটি সর্বোচ্চ ৬ MB), স্বয়ংক্রিয় ইউনিক ৬-অক্ষরের Person ID তৈরি, তারিখ নির্বাচন এবং Storage Server A/B ও API-তে জমা।
+- **পরিবারের গাছ (Family Tree)**: পারিবারিক সম্পর্ক গ্রাফ (দাদা-দাদি, নানা-নানি, বাবা-মা, ভাই-বোন, সন্তান, নাতি-নাতনি, চাচা-ফুফু, মামা-খালা, চাচাতো/মামাতো ভাই-বোন, ভাতিজা/ভাগনে) এবং যেকোনো ব্যক্তিকে **Main** করে সম্পর্ক অন্বেষণ।
+- **প্রতিষ্ঠাতা, বিস্তারিত ও যোগাযোগ**: ড্রয়ার ও তথ্য স্ক্রিন থেকে সরাসরি ফোন কল, ইমেইল, WhatsApp ও সোশ্যাল লিংক অ্যাক্সেস।
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## প্রযুক্তি ও আর্কিটেকচার
+- **ভাষা ও UI**: Kotlin, Jetpack Compose, Material Design 3 (Edge-to-Edge), Navigation Compose (`@Serializable` type-safe routes), Adaptive Bottom Bar / Navigation Rail।
+- **নেটওয়ার্ক ও মিডিয়া**: OkHttp, Kotlinx Serialization, Coil, এবং বান্ডেলকৃত বাংলা ফন্ট (`Hind Siliguri`, `Noto Sans Bengali`)।
+- **ব্যাকএন্ড সংযোগ**: `https://deyaler.jannatsonaamar.workers.dev` এবং Google Apps Script মিডিয়া স্টোরেজ সার্ভার।
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## প্রতিষ্ঠাতা ও নির্মাতা
+**বিপুল শেখ** — সাইনদহ, পলাশবাড়ী-৫৭৩০, গাইবান্ধা।
